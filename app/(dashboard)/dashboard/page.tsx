@@ -60,6 +60,38 @@ export default function Dashboard() {
                     </p>
                 </div>
             </div>
+
+            {/* Leaderboard - top 10 */}
+            <div className='text-xs border rounded border-slate-200'>
+                {/* Column names */}
+                <div className='bg-gray-100 p-2'>
+                    <div className='grid grid-cols-4 gap-3'>
+                        <p>RANK</p>
+                        <p>RIDER NAME</p>
+                        <p>MILES</p>
+                        <p>LAST RIDE</p>
+                    </div>
+                </div>
+
+                {/* Row data */}
+                <div className='grid grid-cols-4 gap-3 p-2'>
+                    {/* first row of data */}
+                    <p>1</p>
+                    <p>Waddle</p>
+                    <p>112.3</p>
+                    <p>30 mins ago</p>
+
+                    {/* second */}
+                    <p>2</p>
+                    <p>munch</p>
+                    <p>50.2</p>
+                    <p>10 hrs ago</p>
+                </div>
+
+                <div className="flex items-center justify-center bg-gray-100 p-2">
+                    <p>View Full Leaderboard -&gt;</p>
+                </div>
+            </div>
         </div>
     );
 }
