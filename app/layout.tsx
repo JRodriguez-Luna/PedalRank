@@ -1,6 +1,5 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import { NavBar } from './components/NavBar';
 
 export const metadata: Metadata = {
     title: 'Pedal Rank',
@@ -16,7 +15,6 @@ export default function RootLayout({
     return (
         <html lang='en'>
             <body className='antialiased '>
-                <NavBar />
                 {children}
             </body>
         </html>
