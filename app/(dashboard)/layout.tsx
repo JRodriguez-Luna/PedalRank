@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { NavBar } from '../components/NavBar';
+import { ClientLayoutWrapper } from './ClientLayoutWrapper';
 
 export const metadata: Metadata = {
     title: 'Pedal Rank',
@@ -9,13 +9,8 @@ export const metadata: Metadata = {
 
 export default function DashboardLayout({
     children,
-}: Readonly<{
+}: {
     children: React.ReactNode;
-}>) {
-    return (
-        <div>
-            <NavBar />
-            <main className='m-5'>{children}</main>
-        </div>
-    );
+}) {
+    return <ClientLayoutWrapper>{children}</ClientLayoutWrapper>;
 }
