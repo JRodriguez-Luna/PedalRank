@@ -14,7 +14,7 @@ export function ClientLayoutWrapper({
     return (
         <div>
             <NavBar isOpen={isOpen} setIsOpen={setIsOpen} />
-            <SideMenu isOpen={isOpen} />
+            <SideMenu setIsOpen={setIsOpen} isOpen={isOpen} />
             <main className='m-5'>{children}</main>
         </div>
     );

@@ -26,7 +26,7 @@ export default function DashboardPage() {
             </div>
 
             {/* Summary Cards */}
-            <div className='grid grid-cols-2 gap-4'>
+            <div className='grid grid-cols-2 sm:grid-cols-4 gap-4'>
                 <div className='flex flex-col justify-center items-center bg-white rounded-lg shadow-md p-6'>
                     <p className='text-xs text-gray-500 uppercase tracking-wide mb-2'>
                         Your Rank
@@ -74,6 +74,7 @@ export default function DashboardPage() {
 
                 {/* Rows */}
                 <div className='divide-y divide-gray-200'>
+                    {/* use map to distripute the data, top 10 only */}
                     <div className='grid grid-cols-4 gap-4 p-4 text-sm hover:bg-gray-50'>
                         <p className='font-semibold'>1</p>
                         <p>Waddle</p>

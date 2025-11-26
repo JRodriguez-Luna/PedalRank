@@ -4,9 +4,10 @@ import Link from 'next/link';
 
 type SideMenuProps = {
     isOpen: boolean;
+    setIsOpen: (value: boolean) => void;
 };
 
-export function SideMenu({ isOpen }: SideMenuProps) {
+export function SideMenu({ isOpen, setIsOpen }: SideMenuProps) {
     const links = [
         { href: '/dashboard', label: 'Dashboard' },
         { href: '/leaderboard', label: 'Leaderboard' },
@@ -31,7 +32,7 @@ export function SideMenu({ isOpen }: SideMenuProps) {
             >
                 {/* Navigation links */}
                 {links.map((l, index) => (
-                    <Link key={index} href={l.href} className='cursor-pointer'>
+                    <Link key={index} onClick={() => setIsOpen(false)} href={l.href} className='cursor-pointer'>
                         {l.label}
                     </Link>
                 ))}
